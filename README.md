@@ -31,7 +31,7 @@ A simple command-line application written in Go for converting currencies using 
 
 1. Create a `.env` file in the project root and add your API key:
    ```
-   OPEN_EXCHANGE_RATES_API_KEY=your_api_key_here
+   API_TOKEN=your_api_key_here
    ```
 
 2. Run the application:
